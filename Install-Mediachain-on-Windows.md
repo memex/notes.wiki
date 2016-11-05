@@ -88,3 +88,7 @@ Publish it:
 ```
 mcclient publish --idSelector 'id' scratch.test temp/test.ndjson
 ```
+
+##Update binaries and client
+
+https://gist.github.com/edsilv/b543362bb57d20b624cb8af9dc7c4a19
