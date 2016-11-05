@@ -11,17 +11,17 @@ mkdir mediachain
   
 cd mediachain
 
-wget https://github.com/mediachain/concat/releases/download/v1.0/mcdir-linux-amd64.tgz
+wget https://github.com/mediachain/concat/releases/download/v1.1/mcdir-v1.1-linux-amd64.tgz
   
-tar -zxvf mcdir-linux-amd64.tgz
+tar -zxvf mcdir-v1.1-linux-amd64.tgz
   
-rm mcdir-linux-amd64.tgz
+rm mcdir-v1.1-linux-amd64.tgz
 
-wget https://github.com/mediachain/concat/releases/download/v1.0/mcnode-linux-amd64.tgz
+wget https://github.com/mediachain/concat/releases/download/v1.1/mcnode-v1.1-linux-amd64.tgz
   
-tar -zxvf mcnode-linmcnode-linux-amd64.tgux-amd64.tg
+tar -zxvf  mcnode-v1.1-linux-amd64.tgz
 
-rm mcnode-linux-amd64.tg
+rm mcnode-v1.1-linux-amd64.tgz
 ```
 
 ##Run mcnode
